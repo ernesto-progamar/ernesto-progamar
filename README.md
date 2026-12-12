@@ -23,14 +23,13 @@ Soy ingeniero en sistemas egresado de CUDEC (2021–2025), con especialidad en P
 
 | Área | Herramientas |
 |---|---|
-| Lenguajes | JavaScript, PHP, Java, C/C++, C# |
-| Web | React, Node.js, WordPress, WooCommerce |
+| Lenguajes | JavaScript, TypeScript, PHP, Java, C/C++, C# |
+| Web | React, Node.js, Angular WordPress, WooCommerce |
 | Bases de datos | MySQL, MariaDB, MongoDB |
 | Automatización | Make, n8n |
 
 ## Actualmente
 
-- Aprendiendo Supabase y TypeScript.
 - Buscando oportunidades como desarrollador o en soporte técnico.
 
 ## Contacto
